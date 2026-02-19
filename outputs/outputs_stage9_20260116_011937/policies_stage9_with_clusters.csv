@@ -1,0 +1,154 @@
+policy_id,policy_name,country,admin_level,row_index_in_embeddings,cluster_kmeans
+1,Social Tariff Scheme – Mitigating the Impact of the Energy Crisis,Greece,National,0,2
+2,Regulatory Package to Protect Affected Households,Greece,National,1,2
+3,Energy Upgrading of Residential Buildings and Promotion of RES for Affected Households,Greece,National,2,2
+4,Recycling Heat Switches,Greece,National,3,2
+5,Recycling – Changing Equipment,Greece,National,4,2
+6,DomesticLaw – Business Programme,Greece,National,5,2
+7,M4: Incentivising Existing Mechanisms for Actions in Affected Households – Just Transition Areas,Greece,National,6,2
+8,M5: Incentivising Existing Mechanisms – Energy Efficiency Obligation Scheme,Greece,National,7,2
+9,M6: Building on Renewable and Citizen Energy Communities to Tackle Energy Poverty,Greece,National,8,2
+10,M7: Information and Education of Affected Households – Energy Efficiency Obligations,Greece,National,9,2
+11,M8: Carrying Out Targeted Information and Education Actions,Greece,National,10,2
+12,Municipal Energy Programs in Kifisia,Greece,Municipal,11,2
+13,Athens Energy Vulnerability Tools & Support,Greece,Municipal,12,2
+14,Municipal Energy Support in Veria,Greece,Municipal,13,2
+15,Municipal Energy Assistance in Komotini,Greece,Municipal,14,2
+16,Municipal Energy Initiatives in Thermaikos,Greece,Municipal,15,2
+17,Mobility Allowance,Greece,National,16,1
+18,Nutritional Allowance for Chronic Patients and Transplant Recipients,Greece,National,17,1
+19,Financial Support Programs for People with Severe Disabilities,Greece,National,18,1
+20,Financial Support for Severe Mental Retardation,Greece,National,19,1
+21,"Support Program for Paraplegic, Quadriplegic and Amputee Individuals",Greece,National,20,1
+22,"Support for Congenital Hemolytic Anemia, Bleeding Diathesis or AIDS",Greece,National,21,1
+23,Allowance for Deaf and Hard of Hearing Persons,Greece,National,22,1
+24,Financial Assistance for People with Visual Impairments,Greece,National,23,1
+25,Financial Assistance for Children with Cerebral Palsy,Greece,National,24,1
+26,Support for Patients and Cured Leprosy Patients and Their Families,Greece,National,25,1
+27,Accessibility & Disability Support in Athens,Greece,Municipal,26,0
+28,Accessibility & Emergency Support in Veria,Greece,Municipal,27,0
+29,Disability Social Support Services in Komotini,Greece,Municipal,28,0
+30,Social & Accessibility Support in Thermaikos,Greece,Municipal,29,0
+31,Disability Accessibility & Civil Protection Upgrades in Kifisia,Greece,Municipal,30,0
+32,Social Allowances and Measures to Reduce Energy Bills,Italy,National,31,2
+33,Zero System Charges for Electricity,Italy,National,32,2
+34,Reduced VAT on Natural Gas,Italy,National,33,2
+35,Installment Plans for Energy Bills,Italy,National,34,2
+36,Energy Tariff for Vulnerable Customers,Italy,National,35,2
+37,Ecobonus (Energy Renovation Tax Deductions),Italy,National,36,2
+38,National Energy Efficiency Fund,Italy,National,37,2
+39,Conto Termico Mechanism,Italy,National,38,2
+40,Energy Performance Certificates,Italy,National,39,2
+41,Energy Tutors,Italy,National,40,2
+42,Social Energy Income,Italy,National,41,2
+43,Subsidized Energy Tariffs,Italy,National,42,2
+44,Expanded Eligibility for Bonuses,Italy,National,43,1
+45,Municipality of Arezzo – Energy and Social Support Initiatives,Italy,Municipal,44,2
+46,Municipality of Serrenti – Smart Grids and Social Inclusion,Italy,Municipal,45,2
+47,Municipality of Parma – Energy Support and Citizen Training,Italy,Municipal,46,2
+48,Municipality of Copertino – Sustainable Energy and Social Protection,Italy,Municipal,47,0
+49,Municipality of Rome II – Energy Transition and Accessibility,Italy,Municipal,48,0
+50,Assegno di Inclusione (Inclusion Allowance),Italy,National,49,1
+51,"M5C2 – Social Infrastructures, Family, Community and Third Sector",Italy,National,50,0
+52,"Law 104/1992 – Framework Law for the Assistance, Social Integration and Rights of Persons with Disabilities",Italy,National,51,0
+53,Article 8 – Economic Support for Persons with Disabilities and Families,Italy,National,52,1
+54,Article 10 – Social Housing and Socio-Rehabilitative Centers,Italy,National,53,0
+55,Article 11 – Coverage for Stays Abroad for Medical Treatment,Italy,National,54,1
+56,Article 27 – Financial Support for Vehicle Modifications,Italy,National,55,1
+57,Article 31 – Housing Adaptation Grants,Italy,National,56,0
+58,Article 33 – Paid Work Leave for Caregivers of Persons with Severe Disabilities,Italy,National,57,1
+59,Article 34 – Provision of Electronic Devices and Technical Aids,Italy,National,58,1
+60,Article 39 – Regional Provisions for Integrated Economic Assistance,Italy,National,59,1
+61,Article 42 – National Fund for Regional Disability Initiatives,Italy,National,60,1
+62,Tax and Vehicle Benefits,Italy,National,61,1
+63,Legge 68/99 – Right to Work for Disabled Persons,Italy,National,62,1
+64,Legge 118/71 – Civil Invalids Benefits,Italy,National,63,1
+65,Legge 104/2020 – Tax and Financial Aid Updates,Italy,National,64,1
+66,Accompanying Allowance for the Absolutely Blind,Italy,National,65,1
+67,Municipality of Arezzo – Accessibility & Social Support,Italy,Municipal,66,0
+68,Municipality of Serrenti – Smart City Domotics & Inclusion,Italy,Municipal,67,2
+69,Municipality of Parma – Collaboration with ANMIC & Energy Advice,Italy,Municipal,68,2
+70,Municipality of Copertino – Disability Ombudsperson & Ambito n.3,Italy,Municipal,69,0
+71,Municipality of Rome II – PEBA & Municipal Disability Services,Italy,Municipal,70,0
+72,Energy Vouchers,France,National,71,2
+73,Energy Saving Certificates (EECs),France,National,72,2
+74,MaPrimeRénov’ (MPR),France,National,73,2
+75,Zero-Interest Eco-Loan (Eco-PTZ),France,National,74,2
+76,Winter Truce and Minimum Electricity Supply,France,National,75,2
+77,Ma Prime Logement Décent,France,National,76,2
+78,Energy and Social Support Initiatives in Besançon,France,Municipal,77,2
+79,Paris Climate and Energy Action Plan with Social Energy Assistance,France,Municipal,78,2
+80,Inclusive Urban Mobility and Energy Transition Plan in Lyon,France,Municipal,79,0
+81,AMELIO Programme and Energy Mediation in Lille,France,Municipal,80,2
+82,AAH – Allocation aux adultes handicapés (Allowance for Adults with Disabilities),France,National,81,1
+83,PCH – Prestation de compensation du handicap (Disability Compensation Allowance),France,National,82,1
+84,APA – Allocation personnalisée d’autonomie (Personal Independence Benefit),France,National,83,1
+85,ASI – Allocation supplémentaire d’invalidité (Supplementary Disability Allowance),France,National,84,1
+86,Housing Assistance (Priority Social Housing and Adaptation Grants),France,National,85,0
+87,MVA – Majoration pour la vie autonome (Independent Living Supplement),France,National,86,1
+88,ASH – Social Housing and Accommodation Support,France,National,87,1
+89,Employment Support (RQTH),France,National,88,1
+90,Tax Benefits (Disability-Related),France,National,89,1
+91,Pension d’Invalidité (Disability Pension),France,National,90,1
+92,PCRTP – Prestation complémentaire pour recours à tierce personne (Supplementary Benefit for Third-Party Assistance),France,National,91,1
+93,Accessibility and Social Inclusion Measures in Besançon,France,Municipal,92,0
+94,Universal Accessibility and Inclusion Policy in Paris,France,Municipal,93,0
+95,Inclusive Urban Mobility and Accessibility in Lyon,France,Municipal,94,0
+96,AMELIO Programme and Accessibility Plan in Lille,France,Municipal,95,0
+97,Social Electric Bonds (BSE),Spain,National,96,2
+98,Vital Minimum Supply,Spain,National,97,2
+99,Energy Renovation Programs,Spain,National,98,2
+100,National Energy Efficiency Fund (EENF),Spain,National,99,2
+101,Temporary Measures for Vulnerable Consumers,Spain,National,100,2
+102,Social Climate Fund Measures,European Union / Spain,National,101,2
+103,Essential energy supply,Spain,National,102,2
+104,Municipality of Esplugues de Llobregat – Esplugues Energia,Spain,Municipal,103,2
+105,Municipality of Barcelona – Climate and Energy Actions (Heating Plan 2025–2035),Spain,Municipal,104,2
+106,Municipality of Barcelona – Energy Advice Points (PAE),Spain,Municipal,105,2
+107,Municipality of Igualada – Local Energy Poverty Actions,Spain,Municipal,106,2
+108,Municipality of Valencia – Right to Energy and Energy Vulnerability Strategy,Spain,Municipal,107,2
+109,Royal Decree 4/99 – Hiring Subsidy for Workers with Disabilities,Spain,National,108,1
+110,Legislative Royal Decree 1/2013 – General Law on Rights of Persons with Disabilities,Spain,National,109,0
+111,Non-Contributory Disability Pension (PNC),Spain,National,110,1
+112,Fiscal Bonuses for Self-Employment (Reductions & Bonuses),Spain,National,111,1
+113,Aids and Subsidies for Program Implementation,Spain,National,112,1
+114,Reserve Quota (2%) for Companies >50 Employees,Spain,National,113,1
+115,Support for Entrepreneurs with Disabilities,Spain,National,114,1
+116,Funding for Supported Employment (MITES),Spain,National,115,1
+117,Incentives for Starting Enterprises (National Financing Info),Spain,National,116,1
+118,Local Disability Plan and Accessibility Protocols in Esplugues de Llobregat,Spain,Municipal,117,0
+119,Municipal Disability Policies and IMPD Coordination in Barcelona,Spain,Municipal,118,0
+120,Accessibility and Inclusion Framework in Barcelona (Mainstreamed Approach),Spain,Municipal,119,0
+121,Accessibility and Social Inclusion Policies in Igualada,Spain,Municipal,120,0
+122,Accessibility and Disability Inclusion Policies in Valencia (OMAD),Spain,Municipal,121,0
+123,Special Public Utility Tariff 08,Cyprus,National,122,2
+124,Provision of Financial Incentives: household PV,Cyprus,National,123,2
+125,Provision of Financial Incentives: Roof thermal insulation,Cyprus,National,124,2
+126,Provision of Financial Incentives: Air-conditioning units,Cyprus,National,125,2
+127,Measures to protect energy-vulnerable consumers (non-disconnection/reconnection for medical risk),Cyprus,National,126,2
+128,SECAP Measures Addressing Energy Poverty in Nicosia,Cyprus,Municipal,127,0
+129,Municipal PV Park and EU Sustainable Energy/Mobility Initiatives in Aradippou,Cyprus,Municipal,128,2
+130,Local Sustainable Energy Initiatives in Athienou,Cyprus,Municipal,129,2
+131,"Green Transition, Sustainable Tourism and Energy Efficiency Projects in Ayia Napa",Cyprus,Municipal,130,2
+132,Covenant of Mayors Energy and Sustainable Mobility Programmes in Limassol,Cyprus,Municipal,131,2
+133,Severe Motor Disability Allowance Scheme,Cyprus,National,132,1
+134,Care Allowance Scheme for Paraplegic & Quadriplegic Persons,Cyprus,National,133,1
+135,Special Allowance for Blind Persons,Cyprus,National,134,1
+136,Mobility Allowance,Cyprus,National,135,1
+137,Mobility Allowance Scheme for Patients under Regular Dialysis Treatment,Cyprus,National,136,1
+138,Mobility Allowance Scheme for Individuals with Thalassemia,Cyprus,National,137,1
+139,Allowance to Persons with Disability for the Provision of a Car,Cyprus,National,138,1
+140,Scheme for the Provision of Financial Assistance for the Purchase of a Wheelchair,Cyprus,National,139,1
+141,Scheme for Wheelchair Loans to Persons with Motor Disability,Cyprus,National,140,1
+142,Disability Parking Card Scheme (Blue Badge),Cyprus,National,141,1
+143,"Financial Assistance Scheme for the Provision of Technical Means, Instruments and Other Aids",Cyprus,National,142,1
+144,"Scheme for the Management/Provision of Technical Means, Instruments and Other Aids",Cyprus,National,143,1
+145,Financial Assistance for Organisations of Persons with Disabilities,Cyprus,National,144,1
+146,Financial Assistance to Organisations of Persons with Disabilities for Hiring Social Assistants,Cyprus,National,145,1
+147,Vacation Subsidy Scheme for Disabled People,Cyprus,National,146,1
+148,Exemption from the Obligation to Pay a Supplement to the Social Insurance Fund,Cyprus,National,147,1
+149,"Free Transport, Cultural Access and Smart Parking for PwD in Nicosia",Cyprus,Municipal,148,0
+150,Participatory Accessibility Mapping and Infrastructure Improvements in Aradippou,Cyprus,Municipal,149,0
+151,Social Support and Accessible Community Services via SKE Athienou,Cyprus,Municipal,150,0
+152,"Accessible Beaches, Cultural Inclusion and SMILE Support Centre in Ayia Napa",Cyprus,Municipal,151,0
+153,Urban Accessibility Masterplan and Inclusive Municipal Services in Limassol,Cyprus,Municipal,152,0

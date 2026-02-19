@@ -1,0 +1,56 @@
+﻿policy_id,policy_name,country,admin_level,Municipality,Policy_type,Link,has_disability_term,has_accessibility_term,has_energy_term,disability_hits,accessibility_hits,energy_hits,disability_sensitive_score,disability_sensitive_label
+28,Accessibility & Emergency Support in Veria,Greece,Municipal,Veria,Service-based,https://www.veria.gr,True,True,True,3,2,2,1.0,high
+121,Accessibility and Social Inclusion Policies in Igualada,Spain,Municipal,Igualada,Regulatory,https://www.auria.org/qui-som/,True,True,True,3,2,1,1.0,high
+96,AMELIO Programme and Accessibility Plan in Lille,France,Municipal,Lille,Service-based,https://lillemetropole.fr/accessibilite-handicap,True,True,True,2,3,1,1.0,high
+68,Municipality of Serrenti – Smart City Domotics & Inclusion,Italy,Municipal,Serrenti,Service-based,https://www.comune.serrenti.ca.it,True,True,True,2,2,2,1.0,high
+31,Disability Accessibility & Civil Protection Upgrades in Kifisia,Greece,Municipal,Kifisia,Service-based,https://kifissia.gr,True,True,True,2,1,1,1.0,high
+67,Municipality of Arezzo – Accessibility & Social Support,Italy,Municipal,Arezzo,Service-based,https://www.comune.arezzo.it,True,True,True,2,1,4,1.0,high
+81,AMELIO Programme and Energy Mediation in Lille,France,Municipal,Lille,Service-based,https://lillemetropole.fr/accessibilite-handicap,True,True,True,2,1,2,1.0,high
+80,Inclusive Urban Mobility and Energy Transition Plan in Lyon,France,Municipal,Lyon,Service-based,https://avelo.grandlyon.com/fileadmin/user_upload/PlanVelo_2024_versionEN.pdf,True,True,True,1,3,1,1.0,high
+49,Municipality of Rome II – Energy Transition and Accessibility,Italy,Municipal,Rome (Municipio II),Service-based,https://www.comune.roma.it,True,True,True,1,1,2,1.0,high
+71,Municipality of Rome II – PEBA & Municipal Disability Services,Italy,Municipal,Rome (Municipio II),Service-based,https://www.comune.roma.it,True,True,True,1,1,2,1.0,high
+152,"Accessible Beaches, Cultural Inclusion and SMILE Support Centre in Ayia Napa",Cyprus,Municipal,Ayia Napa,Service/Accessibility,https://www.agianapa.org.cy/el/,True,True,False,4,3,0,0.9,high
+151,Social Support and Accessible Community Services via SKE Athienou,Cyprus,Municipal,Athienou,Service/Social Support,https://athienou.org.cy/,True,True,False,4,1,0,0.9,high
+95,Inclusive Urban Mobility and Accessibility in Lyon,France,Municipal,Lyon,Service-based,https://www.grandlyon.com/mes-services-au-quotidien/se-deplacer/accessibilite,True,True,False,3,3,0,0.9,high
+120,Accessibility and Inclusion Framework in Barcelona (Mainstreamed Approach),Spain,Municipal,Barcelona,Regulatory,https://sites.google.com/view/sinmadif,True,True,False,3,3,0,0.9,high
+86,Housing Assistance (Priority Social Housing and Adaptation Grants),France,National,-,Service-based,https://www.service-public.fr/particuliers/vosdroits/F1776,True,True,False,3,2,0,0.9,high
+118,Local Disability Plan and Accessibility Protocols in Esplugues de Llobregat,Spain,Municipal,Esplugues de Llobregat,Service-based,https://espluguessensebarreres.entitats.esplugues.cat/,True,True,False,3,2,0,0.9,high
+142,Disability Parking Card Scheme (Blue Badge),Cyprus,National,-,Service/Parking,http://www.dmsw.gov.cy/dmsw/dsid/dsid.nsf/dsipd18_en/dsipd18_en?OpenDocument,True,True,False,3,2,0,0.9,high
+56,Article 27 – Financial Support for Vehicle Modifications,Italy,National,-,Financial,https://commission.europa.eu/publications/italy-draft-updated-necp-2021-2030_en,True,True,False,3,1,0,0.9,high
+57,Article 31 – Housing Adaptation Grants,Italy,National,-,Financial,https://commission.europa.eu/publications/italy-draft-updated-necp-2021-2030_en,True,True,False,3,1,0,0.9,high
+149,"Free Transport, Cultural Access and Smart Parking for PwD in Nicosia",Cyprus,Municipal,Nicosia,Service/Accessibility,https://www.gov.cy/dmsw-dsid/en/ | https://www.nicosia.org.cy/el-GR/news/announcements/2024/19394/,True,True,False,3,1,0,0.9,high
+153,Urban Accessibility Masterplan and Inclusive Municipal Services in Limassol,Cyprus,Municipal,Limassol,Strategic/Accessibility,https://www.limassol.org.cy/en/home/1000,True,True,False,2,4,0,0.9,high
+122,Accessibility and Disability Inclusion Policies in Valencia (OMAD),Spain,Municipal,Valencia,Service-based,https://plenainclusioncv.org/,True,True,False,2,3,0,0.9,high
+27,Accessibility & Disability Support in Athens,Greece,Municipal,Athens,Service-based,https://www.cityofathens.gr,True,True,False,2,2,0,0.9,high
+119,Municipal Disability Policies and IMPD Coordination in Barcelona,Spain,Municipal,Barcelona,Service-based,https://ajuntament.barcelona.cat/accessible/ca/qui-som/institut-municipal-de-persones-amb-discapacitat,True,True,False,2,2,0,0.9,high
+150,Participatory Accessibility Mapping and Infrastructure Improvements in Aradippou,Cyprus,Municipal,Aradippou,Programme/Accessibility,https://aradippou.org.cy/,True,True,False,2,2,0,0.9,high
+52,"Law 104/1992 – Framework Law for the Assistance, Social Integration and Rights of Persons with Disabilities",Italy,National,-,Regulatory,https://www.normattiva.it/uri-res/N2Ls?urn%3Anir%3Astato%3Alegge%3A1992-02-05%3B104=,True,True,False,2,1,0,0.9,high
+59,Article 34 – Provision of Electronic Devices and Technical Aids,Italy,National,-,Service-based,https://commission.europa.eu/publications/italy-draft-updated-necp-2021-2030_en,True,True,False,2,1,0,0.9,high
+110,Legislative Royal Decree 1/2013 – General Law on Rights of Persons with Disabilities,Spain,National,-,Regulatory,https://www.boe.es,True,True,False,2,1,0,0.9,high
+115,Support for Entrepreneurs with Disabilities,Spain,National,-,Financial,https://www.sepe.es,True,True,False,2,1,0,0.9,high
+51,"M5C2 – Social Infrastructures, Family, Community and Third Sector",Italy,National,-,Service-based,https://www.lavoro.gov.it/strumenti-e-servizi/Attuazione-Interventi-PNRR/Pagine/M5C2,True,True,False,1,3,0,0.9,high
+30,Social & Accessibility Support in Thermaikos,Greece,Municipal,Thermaikos,Service-based,https://www.thermaikos.gr,True,True,False,1,1,0,0.9,high
+94,Universal Accessibility and Inclusion Policy in Paris,France,Municipal,Paris,Service-based,https://www.paris.fr/pages/handicap-inclusion-373,True,True,False,1,1,0,0.9,high
+107,Municipality of Igualada – Local Energy Poverty Actions,Spain,Municipal,Igualada,Service-based,https://www.igualada.cat/,True,False,True,4,0,4,0.7,high
+69,Municipality of Parma – Collaboration with ANMIC & Energy Advice,Italy,Municipal,Parma,Service-based,https://www.comune.parma.it,True,False,True,3,0,2,0.7,high
+103,Essential energy supply,Spain,National,-,Regulatory,https://www.miteco.gob.es/es/energia/pobreza-energetica/,True,False,True,3,0,2,0.7,high
+104,Municipality of Esplugues de Llobregat – Esplugues Energia,Spain,Municipal,Esplugues de Llobregat,Service-based,https://www.esplugues.cat/serveis/directori-serveis/esplugues-energia/,True,False,True,3,0,1,0.7,high
+123,Special Public Utility Tariff 08,Cyprus,National,-,Financial,https://www.eac.com.cy/EL/RegulatedActivities/Supply/tariffs/Pages/Beneficiaries-of-tariff-code-08.aspx,True,False,True,3,0,4,0.7,high
+124,Provision of Financial Incentives: household PV,Cyprus,National,-,Financial,https://resecfund.org.cy/el/kat_A2_2024,True,False,True,3,0,4,0.7,high
+47,Municipality of Parma – Energy Support and Citizen Training,Italy,Municipal,Parma,Financial,https://www.comune.parma.it,True,False,True,2,0,2,0.7,high
+70,Municipality of Copertino – Disability Ombudsperson & Ambito n.3,Italy,Municipal,Copertino,Service-based,https://www.comune.copertino.le.it,True,False,True,2,0,1,0.7,high
+108,Municipality of Valencia – Right to Energy and Energy Vulnerability Strategy,Spain,Municipal,Valencia,Service-based,https://climaienergia.com/es/oficina/derecho-energia/,True,False,True,2,0,1,0.7,high
+125,Provision of Financial Incentives: Roof thermal insulation,Cyprus,National,-,Financial,https://resecfund.org.cy/el/kat_B2_2024,True,False,True,2,0,3,0.7,high
+126,Provision of Financial Incentives: Air-conditioning units,Cyprus,National,-,Financial,https://ahkplus.org.cy/,True,False,True,2,0,2,0.7,high
+128,SECAP Measures Addressing Energy Poverty in Nicosia,Cyprus,Municipal,Nicosia,Strategic/Plan,https://eu-mayors.ec.europa.eu/en/signatory/15725,True,False,True,2,0,2,0.7,high
+14,Municipal Energy Support in Veria,Greece,Municipal,Veria,Financial,https://www.veria.gr,True,False,True,1,0,4,0.7,high
+15,Municipal Energy Assistance in Komotini,Greece,Municipal,Komotini,Financial,https://www.komotini.gr,True,False,True,1,0,4,0.7,high
+45,Municipality of Arezzo – Energy and Social Support Initiatives,Italy,Municipal,Arezzo,Financial,https://www.comune.arezzo.it,True,False,True,1,0,4,0.7,high
+48,Municipality of Copertino – Sustainable Energy and Social Protection,Italy,Municipal,Copertino,Service-based,https://www.comune.copertino.le.it,True,False,True,1,0,1,0.7,high
+78,Energy and Social Support Initiatives in Besançon,France,Municipal,Besançon,Service-based,https://www.grandbesancon.fr/infos-pratiques/solidarite-sante/acceder-a-un-logement/vivre-en-residence-autonomie-conjuguer-independance-et-convivialite/,True,False,True,1,0,5,0.7,high
+79,Paris Climate and Energy Action Plan with Social Energy Assistance,France,Municipal,Paris,Service-based,https://www.paris.fr/pages/aides-au-logement-3827/,True,False,True,1,0,4,0.7,high
+105,Municipality of Barcelona – Climate and Energy Actions (Heating Plan 2025–2035),Spain,Municipal,Barcelona,Service-based,https://www.barcelona.cat/barcelona-pel-clima/es/pla-clima/plan-calor,True,False,True,1,0,3,0.7,high
+106,Municipality of Barcelona – Energy Advice Points (PAE),Spain,Municipal,Barcelona,Service-based,https://www.habitatge.barcelona/es/servicios-ayudas/derechos-energeticos/los-puntos-de-asesoramiento-energetico,True,False,True,1,0,6,0.7,high
+129,Municipal PV Park and EU Sustainable Energy/Mobility Initiatives in Aradippou,Cyprus,Municipal,Aradippou,Strategic/Project,https://aradippou.org.cy/,True,False,True,1,0,3,0.7,high
+130,Local Sustainable Energy Initiatives in Athienou,Cyprus,Municipal,Athienou,Strategic/Project,https://www.athienou.org.cy/,True,False,True,1,0,1,0.7,high
+132,Covenant of Mayors Energy and Sustainable Mobility Programmes in Limassol,Cyprus,Municipal,Limassol,Strategic/Plan,https://www.limassol.org.cy/en/home/1000,True,False,True,1,0,1,0.7,high

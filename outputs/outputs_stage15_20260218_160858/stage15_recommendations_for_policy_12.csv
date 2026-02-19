@@ -1,0 +1,11 @@
+﻿query_policy_id,query_policy_name,query_country,query_admin_level,row_index,policy_id,similarity,policy_name,country,admin_level,Municipality,Policy_type,Link
+12,Municipal Energy Programs in Kifisia,Greece,Municipal,106,107,0.7131499,Municipality of Igualada – Local Energy Poverty Actions,Spain,Municipal,Igualada,Service-based,https://www.igualada.cat/
+12,Municipal Energy Programs in Kifisia,Greece,Municipal,46,47,0.70398474,Municipality of Parma – Energy Support and Citizen Training,Italy,Municipal,Parma,Financial,https://www.comune.parma.it
+12,Municipal Energy Programs in Kifisia,Greece,Municipal,130,131,0.6949345,"Green Transition, Sustainable Tourism and Energy Efficiency Projects in Ayia Napa",Cyprus,Municipal,Ayia Napa,Strategic/Project,https://www.agianapa.org.cy/el/
+12,Municipal Energy Programs in Kifisia,Greece,Municipal,44,45,0.6786448,Municipality of Arezzo – Energy and Social Support Initiatives,Italy,Municipal,Arezzo,Financial,https://www.comune.arezzo.it
+12,Municipal Energy Programs in Kifisia,Greece,Municipal,45,46,0.6762376,Municipality of Serrenti – Smart Grids and Social Inclusion,Italy,Municipal,Serrenti,Service-based,https://www.comune.serrenti.ca.it
+12,Municipal Energy Programs in Kifisia,Greece,Municipal,128,129,0.6731463,Municipal PV Park and EU Sustainable Energy/Mobility Initiatives in Aradippou,Cyprus,Municipal,Aradippou,Strategic/Project,https://aradippou.org.cy/
+12,Municipal Energy Programs in Kifisia,Greece,Municipal,103,104,0.6713333,Municipality of Esplugues de Llobregat – Esplugues Energia,Spain,Municipal,Esplugues de Llobregat,Service-based,https://www.esplugues.cat/serveis/directori-serveis/esplugues-energia/
+12,Municipal Energy Programs in Kifisia,Greece,Municipal,67,68,0.66429883,Municipality of Serrenti – Smart City Domotics & Inclusion,Italy,Municipal,Serrenti,Service-based,https://www.comune.serrenti.ca.it
+12,Municipal Energy Programs in Kifisia,Greece,Municipal,129,130,0.6627297,Local Sustainable Energy Initiatives in Athienou,Cyprus,Municipal,Athienou,Strategic/Project,https://www.athienou.org.cy/
+12,Municipal Energy Programs in Kifisia,Greece,Municipal,107,108,0.65871817,Municipality of Valencia – Right to Energy and Energy Vulnerability Strategy,Spain,Municipal,Valencia,Service-based,https://climaienergia.com/es/oficina/derecho-energia/

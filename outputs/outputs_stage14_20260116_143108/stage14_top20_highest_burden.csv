@@ -1,0 +1,21 @@
+﻿policy_id,policy_name,country,admin_level,Municipality,Policy_type,Link,doc_hits,doc_list_separators,proc_hits,elig_hits,docs_burden,steps_burden,eligibility_burden,admin_burden_score
+125,Provision of Financial Incentives: Roof thermal insulation,Cyprus,National,-,Financial,https://resecfund.org.cy/el/kat_B2_2024,5,5,4,2,1.0,0.5,0.25,0.675
+124,Provision of Financial Incentives: household PV,Cyprus,National,-,Financial,https://resecfund.org.cy/el/kat_A2_2024,6,6,4,1,1.0,0.5,0.125,0.65
+126,Provision of Financial Incentives: Air-conditioning units,Cyprus,National,-,Financial,https://ahkplus.org.cy/,5,6,4,1,1.0,0.5,0.125,0.65
+142,Disability Parking Card Scheme (Blue Badge),Cyprus,National,-,Service/Parking,http://www.dmsw.gov.cy/dmsw/dsid/dsid.nsf/dsipd18_en/dsipd18_en?OpenDocument,7,3,3,1,1.0,0.375,0.125,0.606
+139,Allowance to Persons with Disability for the Provision of a Car,Cyprus,National,-,Financial,Department for Social Inclusion of Persons with Disabilities (DSID) | DEPARTMENT FOR SOCIAL INCLUSION OF PERSONS WITH DISABILITIES - Allowance to persons with disability for the provision of a car,7,4,3,0,1.0,0.375,0.0,0.581
+147,Vacation Subsidy Scheme for Disabled People,Cyprus,National,-,Financial,Department for Social Inclusion of Persons with Disabilities (DSID) | ΣΧΕΔΙΟ ΕΠΙΧΟΡΗΓΗΣΗΣ ΔΙΑΚΟΠΩΝ ΓΙΑ ΑΤΟΜΑ ΜΕ ΑΝΑΠΗΡΙΕΣ,6,3,3,0,1.0,0.375,0.0,0.581
+143,"Financial Assistance Scheme for the Provision of Technical Means, Instruments and Other Aids",Cyprus,National,-,Financial,"Department for Social Inclusion of Persons with Disabilities (DSID) | 5. FINANCIAL ASSISTANCE SCHEME FOR THE PROVISION OF TECHNICAL MEANS, INSTRUMENTS AND OTHER AIDS FOR PERSONS WITH DISABILITIES.pdf",5,3,3,0,1.0,0.375,0.0,0.581
+1,Social Tariff Scheme – Mitigating the Impact of the Energy Crisis,Greece,National,-,Financial,https://www.gov.gr,5,4,3,0,1.0,0.375,0.0,0.581
+4,Recycling Heat Switches,Greece,National,-,Financial,https://ypen.gov.gr,4,3,3,0,0.967,0.375,0.0,0.566
+15,Municipal Energy Assistance in Komotini,Greece,Municipal,Komotini,Financial,https://www.komotini.gr,4,3,3,0,0.967,0.375,0.0,0.566
+97,Social Electric Bonds (BSE),Spain,National,-,Financial,https://www.miteco.gob.es/es/energia/pobreza-energetica/pe-001/que-es.html,5,5,2,1,1.0,0.25,0.125,0.562
+127,Measures to protect energy-vulnerable consumers (non-disconnection/reconnection for medical risk),Cyprus,National,-,Regulatory,https://www.energy.gov.cy/assets/modules/wnp/articles/202310/241/editor/kdp3102023.pdf,7,4,2,1,1.0,0.25,0.125,0.562
+123,Special Public Utility Tariff 08,Cyprus,National,-,Financial,https://www.eac.com.cy/EL/RegulatedActivities/Supply/tariffs/Pages/Beneficiaries-of-tariff-code-08.aspx,5,3,1,2,1.0,0.125,0.25,0.544
+133,Severe Motor Disability Allowance Scheme,Cyprus,National,-,Financial,Department for Social Inclusion of Persons with Disabilities (DSID) | SEVERE MOTOR DISABILITY ALLOWANCE SCHEME.pdf,8,3,2,0,1.0,0.25,0.0,0.538
+134,Care Allowance Scheme for Paraplegic & Quadriplegic Persons,Cyprus,National,-,Financial,Department for Social Inclusion of Persons with Disabilities (DSID) | DEPARTMENT FOR SOCIAL INCLUSION OF PERSONS WITH DISABILITIES - Care Allowance Scheme for Paraplegic & Quadriplegic Persons,6,3,2,0,1.0,0.25,0.0,0.538
+140,Scheme for the Provision of Financial Assistance for the Purchase of a Wheelchair,Cyprus,National,-,Financial,Department for Social Inclusion of Persons with Disabilities (DSID) | DEPARTMENT FOR SOCIAL INCLUSION OF PERSONS WITH DISABILITIES - Scheme for the Provision of Financial Assistance for the Purchase of a Wheelchair,5,3,2,0,1.0,0.25,0.0,0.538
+112,Fiscal Bonuses for Self-Employment (Reductions & Bonuses),Spain,National,-,Financial,https://www.seg-social.es,5,3,1,1,1.0,0.125,0.125,0.519
+14,Municipal Energy Support in Veria,Greece,Municipal,Veria,Financial,https://www.veria.gr,4,2,2,1,0.867,0.25,0.125,0.503
+99,Energy Renovation Programs,Spain,National,-,Financial,https://www.idae.es/ayudas-y-financiacion/para-la-rehabilitacion-de-edificios/programa-pree-5000-rehabilitacion,3,3,2,2,0.8,0.25,0.25,0.498
+82,AAH – Allocation aux adultes handicapés (Allowance for Adults with Disabilities),France,National,-,Financial,https://www.service-public.gouv.fr/particuliers/vosdroits/F12242,5,3,1,0,1.0,0.125,0.0,0.494

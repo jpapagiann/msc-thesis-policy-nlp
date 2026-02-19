@@ -1,0 +1,11 @@
+﻿country,threshold,pct_ge_threshold
+Cyprus,0.4,96.7741935483871
+Cyprus,0.7,45.16129032258065
+France,0.4,72.0
+France,0.7,32.0
+Greece,0.4,48.38709677419355
+Greece,0.7,19.35483870967742
+Italy,0.4,60.0
+Italy,0.7,35.0
+Spain,0.4,76.92307692307692
+Spain,0.7,50.0

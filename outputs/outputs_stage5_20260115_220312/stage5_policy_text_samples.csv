@@ -1,0 +1,80 @@
+policy_id,policy_name,country,admin_level,policy_text
+1,Social Tariff Scheme – Mitigating the Impact of the Energy Crisis,Greece,National,"Description: Preferential electricity pricing scheme for households experiencing energy poverty, reducing electricity costs during periods of crisis.
+Program Overview: Comprehensive social electricity tariff providing financial support to low-income households by covering a significant portion of electricity bills.
+Benefits Included: Monthly electricity bill discount; protection from power disconnection; retroactive application up to 12 months; automatic renewal if eligibility continues.
+Eligibility: Households affected by energy poverty.
+Detailed Eligibility Requirements: Annual energy cost < 80% of minimum required energy cost; annual net income < 60% of median equivalent income (OECD scale); income thresholds by household size; Greek citizenship or legal residence; applicant must be primary electricity bill holder.
+Beneficiaries: Low-income households affected by energy poverty.
+Required Documents: Income tax return (E1); electricity bill; identity card or passport; AMKA; bank account details.
+How to apply: Apply online via gov.gr using TaxisNet credentials or in person at KEP service centers."
+2,Regulatory Package to Protect Affected Households,Greece,National,"Description: Regulatory framework ensuring continuation of consumer-protection measures, including facilitation of overdue debt settlements and smart meter rollout.
+Program Overview: Targeted regulatory measures to strengthen consumer protection for households affected by energy poverty.
+Benefits Included: Protection from disconnection; facilitated debt settlement; enhanced consumer protection through smart metering.
+Eligibility: Households affected by energy poverty.
+Detailed Eligibility Requirements: Annual energy cost < 80% of minimum required energy cost; annual net income < 60% of median equivalent income (OECD scale).
+Beneficiaries: Households affected by energy poverty.
+How to apply: Implemented automatically through the national regulatory framework; guidance available via gov.gr."
+3,Energy Upgrading of Residential Buildings and Promotion of RES for Affected Households,Greece,National,"Description: Subsidy scheme supporting energy upgrades of residential buildings and installation of RES systems to improve efficiency and self-consumption.
+Program Overview: National and regional programs supporting building renovation and RES installations for energy-poor households.
+Benefits Included: Subsidies for energy efficiency upgrades; support for RES installation; energy savings.
+Eligibility: Households affected by energy poverty.
+Detailed Eligibility Requirements: Eligibility under national renovation or RES subsidy programs; income and vulnerability criteria per program call.
+Beneficiaries: Energy-poor households.
+Required Documents: Proof of residence; income documentation; energy benefit statements; technical documentation.
+How to apply: Apply via national renovation or RES subsidy platforms through gov.gr."
+4,Recycling Heat Switches,Greece,National,"Description: €100 million program supporting purchase and installation of efficient water-heater systems to improve household energy efficiency.
+Program Overview: National subsidy scheme for replacing inefficient water-heater systems in energy-poor households.
+Benefits Included: Subsidy for purchase and installation of efficient water-heater systems; reduced energy consumption.
+Eligibility: Households affected by energy poverty.
+Detailed Eligibility Requirements: Annual energy cost < 80% of minimum required energy cost; annual net income < 60% of median equivalent income (OECD scale).
+Beneficiaries: Energy-poor households.
+Required Documents: Electricity bill; income tax declaration (E1); proof of residence; identification document.
+How to apply: Apply online via the official national digital platform using TaxisNet credentials."
+5,Recycling – Changing Equipment,Greece,National,"Description: €286 million program enabling replacement of energy-intensive household appliances to achieve significant electricity reduction.
+Program Overview: National appliance replacement subsidy program for energy-poor households.
+Benefits Included: Replacement of energy-intensive appliances; target electricity reduction ≥43%.
+Eligibility: Households affected by energy poverty.
+Detailed Eligibility Requirements: Annual energy cost < 80% of minimum required energy cost; annual net income < 60% of median equivalent income (OECD scale).
+Beneficiaries: Energy-poor households.
+Required Documents: Electricity bill; income tax declaration (E1); appliance replacement documentation.
+How to apply: Apply online via the official national digital platform using TaxisNet credentials; voucher-based redemption."
+6,DomesticLaw – Business Programme,Greece,National,"Description: Program enhancing energy efficiency in companies through financing mechanisms and tax incentives for energy- and water-saving measures.
+Program Overview: National framework integrating financing mechanisms with tax incentives to promote energy efficiency in businesses.
+Benefits Included: Access to financing mechanisms; tax incentives; support for energy- and water-saving investments.
+Eligibility: Businesses and stakeholders implementing efficiency measures.
+Detailed Eligibility Requirements: Participation under national tax and financing frameworks; compliance with legislative requirements.
+Beneficiaries: Businesses and stakeholders.
+Required Documents: Business tax records; investment plans; technical documentation.
+How to apply: Participation through national financing and tax-incentive frameworks; no individual application platform."
+7,M4: Incentivising Existing Mechanisms for Actions in Affected Households – Just Transition Areas,Greece,National,"Description: Interventions promoting installation of efficient heating, cooling, and hot-water systems in low-performance residential buildings in Just Transition Areas.
+Program Overview: Energy efficiency actions implemented through Energy Efficiency Obligation Schemes in Just Transition Areas.
+Benefits Included: Energy-efficiency interventions; enhanced energy-saving impact.
+Eligibility: Households affected by energy poverty.
+Detailed Eligibility Requirements: Annual energy cost < 80% of minimum required energy cost; annual net income < 60% of median equivalent income (OECD scale); residence in Just Transition Areas.
+Beneficiaries: Energy-poor households in Just Transition Areas.
+Required Documents: Income and residence documentation; eligibility verification via national databases.
+How to apply: Implemented through Energy Efficiency Obligation Schemes; no direct household application."
+8,M5: Incentivising Existing Mechanisms – Energy Efficiency Obligation Scheme,Greece,National,"Description: Review of energy community frameworks to maximize social benefit, including virtual net-metering through the Apollo program.
+Program Overview: National measure supporting citizen and renewable energy communities to address energy poverty.
+Benefits Included: Up to 90% of electricity consumption covered via virtual net-metering; social benefit maximization.
+Eligibility: Citizen and renewable energy communities.
+Detailed Eligibility Requirements: Participation as member of an energy community; compliance with program framework.
+Beneficiaries: Citizen and renewable energy communities.
+Required Documents: Energy community registration documents; technical net-metering documentation.
+How to apply: Participation through energy community frameworks and the Apollo program."
+9,M6: Building on Renewable and Citizen Energy Communities to Tackle Energy Poverty,Greece,National,"Description: Innovative public or blended-finance programs supporting energy-poor households through energy communities.
+Program Overview: Design and implementation of financing programs combining public and private funds to address energy poverty.
+Benefits Included: Access to public or blended-finance support for energy-poor households.
+Eligibility: Citizen and renewable energy communities.
+Detailed Eligibility Requirements: Membership in energy communities; financing eligibility criteria per program call.
+Beneficiaries: Citizen and renewable energy communities.
+Required Documents: Community registration documentation; financing eligibility documentation.
+How to apply: Apply via national or hybrid public-private financing schemes."
+10,M7: Information and Education of Affected Households – Energy Efficiency Obligations,Greece,National,"Description: Targeted information and training actions, including provision of specialized technical advisors, to combat energy poverty.
+Program Overview: Information and education measures implemented by obligated parties under energy efficiency obligations.
+Benefits Included: Training actions; advisory support; information provision.
+Eligibility: Households affected by energy poverty.
+Detailed Eligibility Requirements: Annual energy cost < 80% of minimum required energy cost; annual net income < 60% of median equivalent income (OECD scale).
+Beneficiaries: Energy-poor households.
+Required Documents: Eligibility confirmation via obligated parties.
+How to apply: Implemented by obligated parties within national EEOS framework."

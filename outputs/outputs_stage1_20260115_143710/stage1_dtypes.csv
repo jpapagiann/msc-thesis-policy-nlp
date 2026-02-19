@@ -1,0 +1,16 @@
+column,dtype
+policy_id,int64
+policy_name,object
+country,object
+admin_level,object
+Municipality,object
+Policy_type,object
+Description,object
+Program_Overview,object
+Benefits_Included,object
+Eligibility,object
+detailed_eligibility_requirements,object
+Beneficiaries,object
+Required_documents,object
+how_to_apply,object
+Link,object

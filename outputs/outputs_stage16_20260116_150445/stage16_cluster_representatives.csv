@@ -1,0 +1,16 @@
+﻿cluster,policy_id,policy_name,country,admin_level,centroid_similarity,dominant_topic_id,Link
+0,67,Municipality of Arezzo – Accessibility & Social Support,Italy,Municipal,0.8729,9,https://www.comune.arezzo.it
+0,31,Disability Accessibility & Civil Protection Upgrades in Kifisia,Greece,Municipal,0.837,2,https://kifissia.gr
+0,150,Participatory Accessibility Mapping and Infrastructure Improvements in Aradippou,Cyprus,Municipal,0.8332,2,https://aradippou.org.cy/
+0,51,"M5C2 – Social Infrastructures, Family, Community and Third Sector",Italy,National,0.8203,8,https://www.lavoro.gov.it/strumenti-e-servizi/Attuazione-Interventi-PNRR/Pagine/M5C2
+0,27,Accessibility & Disability Support in Athens,Greece,Municipal,0.8145,2,https://www.cityofathens.gr
+1,145,Financial Assistance for Organisations of Persons with Disabilities,Cyprus,National,0.8505,4,Department for Social Inclusion of Persons with Disabilities (DSID) | DEPARTMENT FOR SOCIAL INCLUSION OF PERSONS WITH DISABILITIES - Financial Assistance for Organisations of Persons with Disabilities
+1,113,Aids and Subsidies for Program Implementation,Spain,National,0.8368,4,https://www.hacienda.gob.es
+1,83,PCH – Prestation de compensation du handicap (Disability Compensation Allowance),France,National,0.8245,0,https://www.service-public.fr/particuliers/vosdroits/F14202
+1,24,Financial Assistance for People with Visual Impairments,Greece,National,0.8226,6,https://www.opeka.gr
+1,17,Mobility Allowance,Greece,National,0.8193,6,https://www.opeka.gr
+2,47,Municipality of Parma – Energy Support and Citizen Training,Italy,Municipal,0.8641,7,https://www.comune.parma.it
+2,107,Municipality of Igualada – Local Energy Poverty Actions,Spain,Municipal,0.8476,7,https://www.igualada.cat/
+2,73,Energy Saving Certificates (EECs),France,National,0.8399,3,https://www.ecologie.gouv.fr/certificats-deconomies-denergie
+2,69,Municipality of Parma – Collaboration with ANMIC & Energy Advice,Italy,Municipal,0.8358,7,https://www.comune.parma.it
+2,104,Municipality of Esplugues de Llobregat – Esplugues Energia,Spain,Municipal,0.8356,7,https://www.esplugues.cat/serveis/directori-serveis/esplugues-energia/

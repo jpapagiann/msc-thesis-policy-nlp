@@ -1,0 +1,11 @@
+policy_id,policy_name,country,admin_level,clean_charlen,clean_tok_count,policy_text_clean_is_empty,policy_text_clean_very_short_chars,policy_text_clean_very_short_tokens
+33,Zero System Charges for Electricity,Italy,National,506,62,False,False,False
+34,Reduced VAT on Natural Gas,Italy,National,521,73,False,False,False
+11,M8: Carrying Out Targeted Information and Education Actions,Greece,National,664,81,False,False,False
+44,Expanded Eligibility for Bonuses,Italy,National,686,86,False,False,False
+43,Subsidized Energy Tariffs,Italy,National,723,90,False,False,False
+66,Accompanying Allowance for the Absolutely Blind,Italy,National,726,86,False,False,False
+10,M7: Information and Education of Affected Households – Energy Efficiency Obligations,Greece,National,734,89,False,False,False
+25,Financial Assistance for Children with Cerebral Palsy,Greece,National,739,93,False,False,False
+9,M6: Building on Renewable and Citizen Energy Communities to Tackle Energy Poverty,Greece,National,741,84,False,False,False
+36,Energy Tariff for Vulnerable Customers,Italy,National,772,93,False,False,False

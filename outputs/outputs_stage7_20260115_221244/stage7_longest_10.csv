@@ -1,0 +1,11 @@
+policy_id,policy_name,country,admin_level,clean_charlen,clean_tok_count,policy_text_clean_is_empty,policy_text_clean_very_short_chars,policy_text_clean_very_short_tokens
+124,Provision of Financial Incentives: household PV,Cyprus,National,1820,219,False,False,False
+123,Special Public Utility Tariff 08,Cyprus,National,1632,190,False,False,False
+126,Provision of Financial Incentives: Air-conditioning units,Cyprus,National,1612,181,False,False,False
+127,Measures to protect energy-vulnerable consumers (non-disconnection/reconnection for medical risk),Cyprus,National,1593,184,False,False,False
+103,Essential energy supply,Spain,National,1401,178,False,False,False
+152,"Accessible Beaches, Cultural Inclusion and SMILE Support Centre in Ayia Napa",Cyprus,Municipal,1378,162,False,False,False
+149,"Free Transport, Cultural Access and Smart Parking for PwD in Nicosia",Cyprus,Municipal,1373,177,False,False,False
+125,Provision of Financial Incentives: Roof thermal insulation,Cyprus,National,1371,167,False,False,False
+50,Assegno di Inclusione (Inclusion Allowance),Italy,National,1348,154,False,False,False
+20,Financial Support for Severe Mental Retardation,Greece,National,1325,159,False,False,False

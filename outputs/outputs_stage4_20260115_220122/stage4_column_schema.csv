@@ -1,0 +1,16 @@
+column_type,column_name
+metadata,policy_id
+metadata,policy_name
+metadata,country
+metadata,admin_level
+metadata,Municipality
+metadata,Policy_type
+metadata,Link
+textual,Description
+textual,Program_Overview
+textual,Benefits_Included
+textual,Eligibility
+textual,detailed_eligibility_requirements
+textual,Beneficiaries
+textual,Required_documents
+textual,how_to_apply

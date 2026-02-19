@@ -1,0 +1,154 @@
+﻿policy_id,policy_name,country,admin_level,Municipality,Policy_type,Link,doc_hits,doc_list_separators,proc_hits,elig_hits,docs_burden,steps_burden,eligibility_burden,admin_burden_score
+125,Provision of Financial Incentives: Roof thermal insulation,Cyprus,National,-,Financial,https://resecfund.org.cy/el/kat_B2_2024,5,5,4,2,1.0,0.5,0.25,0.675
+124,Provision of Financial Incentives: household PV,Cyprus,National,-,Financial,https://resecfund.org.cy/el/kat_A2_2024,6,6,4,1,1.0,0.5,0.125,0.65
+126,Provision of Financial Incentives: Air-conditioning units,Cyprus,National,-,Financial,https://ahkplus.org.cy/,5,6,4,1,1.0,0.5,0.125,0.65
+142,Disability Parking Card Scheme (Blue Badge),Cyprus,National,-,Service/Parking,http://www.dmsw.gov.cy/dmsw/dsid/dsid.nsf/dsipd18_en/dsipd18_en?OpenDocument,7,3,3,1,1.0,0.375,0.125,0.606
+139,Allowance to Persons with Disability for the Provision of a Car,Cyprus,National,-,Financial,Department for Social Inclusion of Persons with Disabilities (DSID) | DEPARTMENT FOR SOCIAL INCLUSION OF PERSONS WITH DISABILITIES - Allowance to persons with disability for the provision of a car,7,4,3,0,1.0,0.375,0.0,0.581
+147,Vacation Subsidy Scheme for Disabled People,Cyprus,National,-,Financial,Department for Social Inclusion of Persons with Disabilities (DSID) | ΣΧΕΔΙΟ ΕΠΙΧΟΡΗΓΗΣΗΣ ΔΙΑΚΟΠΩΝ ΓΙΑ ΑΤΟΜΑ ΜΕ ΑΝΑΠΗΡΙΕΣ,6,3,3,0,1.0,0.375,0.0,0.581
+143,"Financial Assistance Scheme for the Provision of Technical Means, Instruments and Other Aids",Cyprus,National,-,Financial,"Department for Social Inclusion of Persons with Disabilities (DSID) | 5. FINANCIAL ASSISTANCE SCHEME FOR THE PROVISION OF TECHNICAL MEANS, INSTRUMENTS AND OTHER AIDS FOR PERSONS WITH DISABILITIES.pdf",5,3,3,0,1.0,0.375,0.0,0.581
+1,Social Tariff Scheme – Mitigating the Impact of the Energy Crisis,Greece,National,-,Financial,https://www.gov.gr,5,4,3,0,1.0,0.375,0.0,0.581
+4,Recycling Heat Switches,Greece,National,-,Financial,https://ypen.gov.gr,4,3,3,0,0.967,0.375,0.0,0.566
+15,Municipal Energy Assistance in Komotini,Greece,Municipal,Komotini,Financial,https://www.komotini.gr,4,3,3,0,0.967,0.375,0.0,0.566
+97,Social Electric Bonds (BSE),Spain,National,-,Financial,https://www.miteco.gob.es/es/energia/pobreza-energetica/pe-001/que-es.html,5,5,2,1,1.0,0.25,0.125,0.562
+127,Measures to protect energy-vulnerable consumers (non-disconnection/reconnection for medical risk),Cyprus,National,-,Regulatory,https://www.energy.gov.cy/assets/modules/wnp/articles/202310/241/editor/kdp3102023.pdf,7,4,2,1,1.0,0.25,0.125,0.562
+123,Special Public Utility Tariff 08,Cyprus,National,-,Financial,https://www.eac.com.cy/EL/RegulatedActivities/Supply/tariffs/Pages/Beneficiaries-of-tariff-code-08.aspx,5,3,1,2,1.0,0.125,0.25,0.544
+133,Severe Motor Disability Allowance Scheme,Cyprus,National,-,Financial,Department for Social Inclusion of Persons with Disabilities (DSID) | SEVERE MOTOR DISABILITY ALLOWANCE SCHEME.pdf,8,3,2,0,1.0,0.25,0.0,0.538
+134,Care Allowance Scheme for Paraplegic & Quadriplegic Persons,Cyprus,National,-,Financial,Department for Social Inclusion of Persons with Disabilities (DSID) | DEPARTMENT FOR SOCIAL INCLUSION OF PERSONS WITH DISABILITIES - Care Allowance Scheme for Paraplegic & Quadriplegic Persons,6,3,2,0,1.0,0.25,0.0,0.538
+140,Scheme for the Provision of Financial Assistance for the Purchase of a Wheelchair,Cyprus,National,-,Financial,Department for Social Inclusion of Persons with Disabilities (DSID) | DEPARTMENT FOR SOCIAL INCLUSION OF PERSONS WITH DISABILITIES - Scheme for the Provision of Financial Assistance for the Purchase of a Wheelchair,5,3,2,0,1.0,0.25,0.0,0.538
+112,Fiscal Bonuses for Self-Employment (Reductions & Bonuses),Spain,National,-,Financial,https://www.seg-social.es,5,3,1,1,1.0,0.125,0.125,0.519
+14,Municipal Energy Support in Veria,Greece,Municipal,Veria,Financial,https://www.veria.gr,4,2,2,1,0.867,0.25,0.125,0.503
+99,Energy Renovation Programs,Spain,National,-,Financial,https://www.idae.es/ayudas-y-financiacion/para-la-rehabilitacion-de-edificios/programa-pree-5000-rehabilitacion,3,3,2,2,0.8,0.25,0.25,0.498
+82,AAH – Allocation aux adultes handicapés (Allowance for Adults with Disabilities),France,National,-,Financial,https://www.service-public.gouv.fr/particuliers/vosdroits/F12242,5,3,1,0,1.0,0.125,0.0,0.494
+137,Mobility Allowance Scheme for Patients under Regular Dialysis Treatment,Cyprus,National,-,Financial,Department for Social Inclusion of Persons with Disabilities (DSID) | DEPARTMENT FOR SOCIAL INCLUSION OF PERSONS WITH DISABILITIES - Mobility Allowance,5,2,1,0,1.0,0.125,0.0,0.494
+135,Special Allowance for Blind Persons,Cyprus,National,-,Financial,Department for Social Inclusion of Persons with Disabilities (DSID) | DEPARTMENT FOR SOCIAL INCLUSION OF PERSONS WITH DISABILITIES - Special Allowance for Blind Persons,6,3,1,0,1.0,0.125,0.0,0.494
+138,Mobility Allowance Scheme for Individuals with Thalassemia,Cyprus,National,-,Financial,Department for Social Inclusion of Persons with Disabilities (DSID) | DEPARTMENT FOR SOCIAL INCLUSION OF PERSONS WITH DISABILITIES - Mobility Allowance,5,2,1,0,1.0,0.125,0.0,0.494
+136,Mobility Allowance,Cyprus,National,-,Financial,http://www.dmsw.gov.cy/dmsw/dsid/dsid.nsf/dsipd14_en/dsipd14_en?OpenDocument,7,3,1,0,1.0,0.125,0.0,0.494
+67,Municipality of Arezzo – Accessibility & Social Support,Italy,Municipal,Arezzo,Service-based,https://www.comune.arezzo.it,3,3,3,0,0.8,0.375,0.0,0.491
+3,Energy Upgrading of Residential Buildings and Promotion of RES for Affected Households,Greece,National,-,Financial,https://www.gov.gr,4,3,1,0,0.967,0.125,0.0,0.479
+115,Support for Entrepreneurs with Disabilities,Spain,National,-,Financial,https://www.sepe.es,4,3,1,0,0.967,0.125,0.0,0.479
+149,"Free Transport, Cultural Access and Smart Parking for PwD in Nicosia",Cyprus,Municipal,Nicosia,Service/Accessibility,https://www.gov.cy/dmsw-dsid/en/ | https://www.nicosia.org.cy/el-GR/news/announcements/2024/19394/,4,3,1,0,0.967,0.125,0.0,0.479
+121,Accessibility and Social Inclusion Policies in Igualada,Spain,Municipal,Igualada,Regulatory,https://www.auria.org/qui-som/,4,3,1,0,0.967,0.125,0.0,0.479
+50,Assegno di Inclusione (Inclusion Allowance),Italy,National,-,Financial,https://www.inps.it/it/it/dettaglio-scheda.it.schede-servizio-strumento.schede-servizi.assegno-di-inclusione-adi.html,3,2,3,1,0.7,0.375,0.125,0.471
+111,Non-Contributory Disability Pension (PNC),Spain,National,-,Financial,https://imserso.es/pnc-prestaciones-subvenciones/pnc-incapacidad,4,2,1,1,0.867,0.125,0.125,0.459
+103,Essential energy supply,Spain,National,-,Regulatory,https://www.miteco.gob.es/es/energia/pobreza-energetica/,3,3,1,2,0.8,0.125,0.25,0.454
+79,Paris Climate and Energy Action Plan with Social Energy Assistance,France,Municipal,Paris,Service-based,https://www.paris.fr/pages/aides-au-logement-3827/,3,3,1,2,0.8,0.125,0.25,0.454
+81,AMELIO Programme and Energy Mediation in Lille,France,Municipal,Lille,Service-based,https://lillemetropole.fr/accessibilite-handicap,3,3,2,0,0.8,0.25,0.0,0.448
+92,PCRTP – Prestation complémentaire pour recours à tierce personne (Supplementary Benefit for Third-Party Assistance),France,National,-,Financial,https://www.service-public.gouv.fr/particuliers/vosdroits/F31435,3,2,3,0,0.7,0.375,0.0,0.446
+5,Recycling – Changing Equipment,Greece,National,-,Financial,https://www.gov.gr,3,2,3,0,0.7,0.375,0.0,0.446
+85,ASI – Allocation supplémentaire d’invalidité (Supplementary Disability Allowance),France,National,-,Financial,https://www.ameli.fr/assure/droits-demarches/invalidite-handicap/invalidite/allocation-supplementaire-invalidite-asi,4,2,1,0,0.867,0.125,0.0,0.434
+84,APA – Allocation personnalisée d’autonomie (Personal Independence Benefit),France,National,-,Financial,https://www.service-public.fr/particuliers/vosdroits/F10009,4,2,1,0,0.867,0.125,0.0,0.434
+69,Municipality of Parma – Collaboration with ANMIC & Energy Advice,Italy,Municipal,Parma,Service-based,https://www.comune.parma.it,3,2,2,1,0.7,0.25,0.125,0.428
+108,Municipality of Valencia – Right to Energy and Energy Vulnerability Strategy,Spain,Municipal,Valencia,Service-based,https://climaienergia.com/es/oficina/derecho-energia/,3,2,2,1,0.7,0.25,0.125,0.428
+47,Municipality of Parma – Energy Support and Citizen Training,Italy,Municipal,Parma,Financial,https://www.comune.parma.it,3,2,2,1,0.7,0.25,0.125,0.428
+12,Municipal Energy Programs in Kifisia,Greece,Municipal,Kifisia,Service-based,https://kifissia.gr,3,1,3,1,0.6,0.375,0.125,0.426
+26,Support for Patients and Cured Leprosy Patients and Their Families,Greece,National,-,Financial,https://www.opeka.gr,3,2,1,2,0.7,0.125,0.25,0.409
+152,"Accessible Beaches, Cultural Inclusion and SMILE Support Centre in Ayia Napa",Cyprus,Municipal,Ayia Napa,Service/Accessibility,https://www.agianapa.org.cy/el/,3,3,1,0,0.8,0.125,0.0,0.404
+24,Financial Assistance for People with Visual Impairments,Greece,National,-,Financial,https://www.opeka.gr,3,3,1,0,0.8,0.125,0.0,0.404
+122,Accessibility and Disability Inclusion Policies in Valencia (OMAD),Spain,Municipal,Valencia,Service-based,https://plenainclusioncv.org/,3,3,1,0,0.8,0.125,0.0,0.404
+45,Municipality of Arezzo – Energy and Social Support Initiatives,Italy,Municipal,Arezzo,Financial,https://www.comune.arezzo.it,3,2,2,0,0.7,0.25,0.0,0.402
+117,Incentives for Starting Enterprises (National Financing Info),Spain,National,-,Financial,https://www.ipyme.org,2,2,3,1,0.533,0.375,0.125,0.396
+87,MVA – Majoration pour la vie autonome (Independent Living Supplement),France,National,-,Financial,https://socialprotection.org/sites/default/files/publications_files/ESPN_FR_SocialProtectionDisability_2022.pdf,4,2,0,0,0.867,0.0,0.0,0.39
+78,Energy and Social Support Initiatives in Besançon,France,Municipal,Besançon,Service-based,https://www.grandbesancon.fr/infos-pratiques/solidarite-sante/acceder-a-un-logement/vivre-en-residence-autonomie-conjuguer-independance-et-convivialite/,3,3,0,1,0.8,0.0,0.125,0.385
+104,Municipality of Esplugues de Llobregat – Esplugues Energia,Spain,Municipal,Esplugues de Llobregat,Service-based,https://www.esplugues.cat/serveis/directori-serveis/esplugues-energia/,3,2,1,1,0.7,0.125,0.125,0.384
+151,Social Support and Accessible Community Services via SKE Athienou,Cyprus,Municipal,Athienou,Service/Social Support,https://athienou.org.cy/,3,3,0,0,0.8,0.0,0.0,0.36
+109,Royal Decree 4/99 – Hiring Subsidy for Workers with Disabilities,Spain,National,-,Financial,https://www.sepe.es,3,2,1,0,0.7,0.125,0.0,0.359
+141,Scheme for Wheelchair Loans to Persons with Motor Disability,Cyprus,National,-,In-kind/Service,Department for Social Inclusion of Persons with Disabilities (DSID) | DEPARTMENT FOR SOCIAL INCLUSION OF PERSONS WITH DISABILITIES - Scheme for Wheelchair Loans,3,2,1,0,0.7,0.125,0.0,0.359
+107,Municipality of Igualada – Local Energy Poverty Actions,Spain,Municipal,Igualada,Service-based,https://www.igualada.cat/,2,2,2,1,0.533,0.25,0.125,0.353
+8,M5: Incentivising Existing Mechanisms – Energy Efficiency Obligation Scheme,Greece,National,-,Service-based,https://ypen.gov.gr,3,2,0,1,0.7,0.0,0.125,0.34
+101,Temporary Measures for Vulnerable Consumers,Spain,National,-,Regulatory,https://ec.europa.eu/clima/eu-action/funding-social-climate-fund_en,3,1,1,1,0.6,0.125,0.125,0.339
+89,Employment Support (RQTH),France,National,-,Regulatory,https://www.service-public.fr/particuliers/vosdroits/F1650,2,3,1,0,0.633,0.125,0.0,0.329
+74,MaPrimeRénov’ (MPR),France,National,-,Financial,https://france-renov.gouv.fr/aides/maprimerenov,2,2,2,0,0.533,0.25,0.0,0.328
+77,Ma Prime Logement Décent,France,National,-,Financial,https://france-renov.gouv.fr/aides/ma-prime-logement-decent,2,2,2,0,0.533,0.25,0.0,0.328
+6,DomesticLaw – Business Programme,Greece,National,-,Financial,https://ypen.gov.gr,2,2,2,0,0.533,0.25,0.0,0.328
+22,"Support for Congenital Hemolytic Anemia, Bleeding Diathesis or AIDS",Greece,National,-,Financial,https://www.opeka.gr,3,1,1,0,0.6,0.125,0.0,0.314
+7,M4: Incentivising Existing Mechanisms for Actions in Affected Households – Just Transition Areas,Greece,National,-,Service-based,https://ypen.gov.gr,3,1,1,0,0.6,0.125,0.0,0.314
+19,Financial Support Programs for People with Severe Disabilities,Greece,National,-,Financial,https://www.opeka.gr,3,1,1,0,0.6,0.125,0.0,0.314
+118,Local Disability Plan and Accessibility Protocols in Esplugues de Llobregat,Spain,Municipal,Esplugues de Llobregat,Service-based,https://espluguessensebarreres.entitats.esplugues.cat/,3,1,1,0,0.6,0.125,0.0,0.314
+68,Municipality of Serrenti – Smart City Domotics & Inclusion,Italy,Municipal,Serrenti,Service-based,https://www.comune.serrenti.ca.it,2,2,1,1,0.533,0.125,0.125,0.309
+71,Municipality of Rome II – PEBA & Municipal Disability Services,Italy,Municipal,Rome (Municipio II),Service-based,https://www.comune.roma.it,2,2,1,1,0.533,0.125,0.125,0.309
+13,Athens Energy Vulnerability Tools & Support,Greece,Municipal,Athens,Service-based,https://energy-poverty-athens.gr,2,1,2,1,0.433,0.25,0.125,0.308
+96,AMELIO Programme and Accessibility Plan in Lille,France,Municipal,Lille,Service-based,https://lillemetropole.fr/accessibilite-handicap,1,3,2,0,0.467,0.25,0.0,0.298
+73,Energy Saving Certificates (EECs),France,National,-,Regulatory,https://www.ecologie.gouv.fr/certificats-deconomies-denergie,2,1,1,2,0.433,0.125,0.25,0.289
+114,Reserve Quota (2%) for Companies >50 Employees,Spain,National,-,Regulatory,https://www.sepe.es,2,3,0,0,0.633,0.0,0.0,0.285
+21,"Support Program for Paraplegic, Quadriplegic and Amputee Individuals",Greece,National,-,Financial,https://www.opeka.gr,2,2,1,0,0.533,0.125,0.0,0.284
+88,ASH – Social Housing and Accommodation Support,France,National,-,Financial,https://socialprotection.org/sites/default/files/publications_files/ESPN_FR_SocialProtectionDisability_2022.pdf,2,2,1,0,0.533,0.125,0.0,0.284
+116,Funding for Supported Employment (MITES),Spain,National,-,Service-based,https://www.mites.gob.es,2,2,1,0,0.533,0.125,0.0,0.284
+113,Aids and Subsidies for Program Implementation,Spain,National,-,Financial,https://www.hacienda.gob.es,2,2,1,0,0.533,0.125,0.0,0.284
+91,Pension d’Invalidité (Disability Pension),France,National,-,Financial,https://www.service-public.gouv.fr/particuliers/vosdroits/F672,2,2,1,0,0.533,0.125,0.0,0.284
+144,"Scheme for the Management/Provision of Technical Means, Instruments and Other Aids",Cyprus,National,-,In-kind/Service,"Department for Social Inclusion of Persons with Disabilities (DSID) | DEPARTMENT FOR SOCIAL INCLUSION OF PERSONS WITH DISABILITIES - Scheme for the management/provision of technical means, instruments and other aids",2,2,1,0,0.533,0.125,0.0,0.284
+55,Article 11 – Coverage for Stays Abroad for Medical Treatment,Italy,National,-,Financial,https://commission.europa.eu/publications/italy-draft-updated-necp-2021-2030_en,2,2,1,0,0.533,0.125,0.0,0.284
+37,Ecobonus (Energy Renovation Tax Deductions),Italy,National,-,Financial,https://www.mase.gov.it/portale/-/bonus-energetici,2,2,1,0,0.533,0.125,0.0,0.284
+70,Municipality of Copertino – Disability Ombudsperson & Ambito n.3,Italy,Municipal,Copertino,Service-based,https://www.comune.copertino.le.it,2,2,1,0,0.533,0.125,0.0,0.284
+64,Legge 118/71 – Civil Invalids Benefits,Italy,National,-,Financial,https://www.normattiva.it/uri-res/N2Ls?urn%3Anir%3Astato%3Alegge%3A1971-03-30%3B118=,2,2,1,0,0.533,0.125,0.0,0.284
+83,PCH – Prestation de compensation du handicap (Disability Compensation Allowance),France,National,-,Financial,https://www.service-public.fr/particuliers/vosdroits/F14202,2,2,1,0,0.533,0.125,0.0,0.284
+59,Article 34 – Provision of Electronic Devices and Technical Aids,Italy,National,-,Service-based,https://commission.europa.eu/publications/italy-draft-updated-necp-2021-2030_en,2,2,1,0,0.533,0.125,0.0,0.284
+20,Financial Support for Severe Mental Retardation,Greece,National,-,Financial,https://www.opeka.gr,2,1,2,0,0.433,0.25,0.0,0.282
+23,Allowance for Deaf and Hard of Hearing Persons,Greece,National,-,Financial,https://www.opeka.gr,2,1,2,0,0.433,0.25,0.0,0.282
+66,Accompanying Allowance for the Absolutely Blind,Italy,National,-,Financial,https://www.inps.it/it/it/dettaglio-scheda.it.schede-servizio-strumento.schede-servizi.50081.indennit-di-accompagnamento-ai-ciechi-civili-assoluti.html,3,0,1,0,0.5,0.125,0.0,0.269
+18,Nutritional Allowance for Chronic Patients and Transplant Recipients,Greece,National,-,Financial,https://www.opeka.gr,3,0,1,0,0.5,0.125,0.0,0.269
+25,Financial Assistance for Children with Cerebral Palsy,Greece,National,-,Financial,https://www.opeka.gr,3,0,1,0,0.5,0.125,0.0,0.269
+98,Vital Minimum Supply,Spain,National,-,Regulatory,https://www.miteco.gob.es/en/energia/energia-electrica/electricidad/contratacion-suministro/cortes-suministro.html,2,2,0,1,0.533,0.0,0.125,0.265
+9,M6: Building on Renewable and Citizen Energy Communities to Tackle Energy Poverty,Greece,National,-,Financial,https://ypen.gov.gr,2,1,1,1,0.433,0.125,0.125,0.264
+16,Municipal Energy Initiatives in Thermaikos,Greece,Municipal,Thermaikos,Service-based,https://www.thermaikos.gr,2,1,1,1,0.433,0.125,0.125,0.264
+146,Financial Assistance to Organisations of Persons with Disabilities for Hiring Social Assistants,Cyprus,National,-,Financial,Department for Social Inclusion of Persons with Disabilities (DSID) | DEPARTMENT FOR SOCIAL INCLUSION OF PERSONS WITH DISABILITIES - Financial Assistance to the Organisations of Persons with Disabilities for Hiring Social Assistants for their Members,1,2,2,0,0.367,0.25,0.0,0.252
+58,Article 33 – Paid Work Leave for Caregivers of Persons with Severe Disabilities,Italy,National,-,Regulatory,https://www.inps.it/it/it/dettaglio-scheda.it.schede-servizio-strumento.schede-servizi.50098.indennit-per-permessi-fruiti-dai-lavoratori-per-assistere-familiari-disabili-in-situazione-di-gravit-o-fruiti-dai-lavoratori-disabili.html,2,2,0,0,0.533,0.0,0.0,0.24
+120,Accessibility and Inclusion Framework in Barcelona (Mainstreamed Approach),Spain,Municipal,Barcelona,Regulatory,https://sites.google.com/view/sinmadif,2,2,0,0,0.533,0.0,0.0,0.24
+41,Energy Tutors,Italy,National,-,Service-based,https://www.sportelloperilconsumatore.it/,2,2,0,0,0.533,0.0,0.0,0.24
+63,Legge 68/99 – Right to Work for Disabled Persons,Italy,National,-,Regulatory,https://www.normattiva.it/uri-res/N2Ls?urn%3Anir%3Astato%3Alegge%3A1999-03-12%3B68=,2,2,0,0,0.533,0.0,0.0,0.24
+75,Zero-Interest Eco-Loan (Eco-PTZ),France,National,-,Financial,https://www.service-public.fr/particuliers/vosdroits/F19905,2,2,0,0,0.533,0.0,0.0,0.24
+90,Tax Benefits (Disability-Related),France,National,-,Financial,https://www.service-public.fr/particuliers/vosdroits/F2651,2,2,0,0,0.533,0.0,0.0,0.24
+48,Municipality of Copertino – Sustainable Energy and Social Protection,Italy,Municipal,Copertino,Service-based,https://www.comune.copertino.le.it,2,1,1,0,0.433,0.125,0.0,0.239
+100,National Energy Efficiency Fund (EENF),Spain,National,-,Financial,https://www.idae.es/ayudas-y-financiacion/fondo-nacional-de-eficiencia-energetica,2,1,1,0,0.433,0.125,0.0,0.239
+153,Urban Accessibility Masterplan and Inclusive Municipal Services in Limassol,Cyprus,Municipal,Limassol,Strategic/Accessibility,https://www.limassol.org.cy/en/home/1000,2,1,1,0,0.433,0.125,0.0,0.239
+150,Participatory Accessibility Mapping and Infrastructure Improvements in Aradippou,Cyprus,Municipal,Aradippou,Programme/Accessibility,https://aradippou.org.cy/,2,1,1,0,0.433,0.125,0.0,0.239
+128,SECAP Measures Addressing Energy Poverty in Nicosia,Cyprus,Municipal,Nicosia,Strategic/Plan,https://eu-mayors.ec.europa.eu/en/signatory/15725,1,2,1,1,0.367,0.125,0.125,0.234
+129,Municipal PV Park and EU Sustainable Energy/Mobility Initiatives in Aradippou,Cyprus,Municipal,Aradippou,Strategic/Project,https://aradippou.org.cy/,1,2,1,1,0.367,0.125,0.125,0.234
+102,Social Climate Fund Measures,European Union / Spain,National,-,Financial,https://commission.europa.eu/strategy-and-policy/priorities-2019-2024/european-green-deal/financing-green-transition/social-climate-fund_en,2,1,0,1,0.433,0.0,0.125,0.22
+65,Legge 104/2020 – Tax and Financial Aid Updates,Italy,National,-,Financial,https://commission.europa.eu/publications/italy-draft-updated-necp-2021-2030_en,1,3,0,0,0.467,0.0,0.0,0.21
+38,National Energy Efficiency Fund,Italy,National,-,Financial,https://www.mase.gov.it/portale/,1,2,1,0,0.367,0.125,0.0,0.209
+86,Housing Assistance (Priority Social Housing and Adaptation Grants),France,National,-,Service-based,https://www.service-public.fr/particuliers/vosdroits/F1776,1,2,1,0,0.367,0.125,0.0,0.209
+62,Tax and Vehicle Benefits,Italy,National,-,Financial,https://www1.agenziaentrate.gov.it/web_app_entrate/agevolazioni_disabilita.html,1,2,1,0,0.367,0.125,0.0,0.209
+42,Social Energy Income,Italy,National,-,Financial,https://www.arera.it/consumatori/bonus-sociale,1,2,1,0,0.367,0.125,0.0,0.209
+39,Conto Termico Mechanism,Italy,National,-,Financial,https://www.mase.gov.it/portale/,1,2,1,0,0.367,0.125,0.0,0.209
+49,Municipality of Rome II – Energy Transition and Accessibility,Italy,Municipal,Rome (Municipio II),Service-based,https://www.comune.roma.it,2,1,0,0,0.433,0.0,0.0,0.195
+46,Municipality of Serrenti – Smart Grids and Social Inclusion,Italy,Municipal,Serrenti,Service-based,https://www.comune.serrenti.ca.it,2,1,0,0,0.433,0.0,0.0,0.195
+119,Municipal Disability Policies and IMPD Coordination in Barcelona,Spain,Municipal,Barcelona,Service-based,https://ajuntament.barcelona.cat/accessible/ca/qui-som/institut-municipal-de-persones-amb-discapacitat,2,1,0,0,0.433,0.0,0.0,0.195
+94,Universal Accessibility and Inclusion Policy in Paris,France,Municipal,Paris,Service-based,https://www.paris.fr/pages/handicap-inclusion-373,2,1,0,0,0.433,0.0,0.0,0.195
+72,Energy Vouchers,France,National,-,Financial,https://chequeenergie.gouv.fr,2,1,0,0,0.433,0.0,0.0,0.195
+52,"Law 104/1992 – Framework Law for the Assistance, Social Integration and Rights of Persons with Disabilities",Italy,National,-,Regulatory,https://www.normattiva.it/uri-res/N2Ls?urn%3Anir%3Astato%3Alegge%3A1992-02-05%3B104=,2,1,0,0,0.433,0.0,0.0,0.195
+148,Exemption from the Obligation to Pay a Supplement to the Social Insurance Fund,Cyprus,National,-,Regulatory,General Health System Regulations (Cyprus) | Εξαιρεσεις απο Συμπληρωμες,1,2,0,1,0.367,0.0,0.125,0.19
+105,Municipality of Barcelona – Climate and Energy Actions (Heating Plan 2025–2035),Spain,Municipal,Barcelona,Service-based,https://www.barcelona.cat/barcelona-pel-clima/es/pla-clima/plan-calor,1,1,1,1,0.267,0.125,0.125,0.189
+145,Financial Assistance for Organisations of Persons with Disabilities,Cyprus,National,-,Financial,Department for Social Inclusion of Persons with Disabilities (DSID) | DEPARTMENT FOR SOCIAL INCLUSION OF PERSONS WITH DISABILITIES - Financial Assistance for Organisations of Persons with Disabilities,1,2,0,0,0.367,0.0,0.0,0.165
+35,Installment Plans for Energy Bills,Italy,National,-,Service-based,https://www.sportelloperilconsumatore.it/,1,2,0,0,0.367,0.0,0.0,0.165
+57,Article 31 – Housing Adaptation Grants,Italy,National,-,Financial,https://commission.europa.eu/publications/italy-draft-updated-necp-2021-2030_en,1,2,0,0,0.367,0.0,0.0,0.165
+60,Article 39 – Regional Provisions for Integrated Economic Assistance,Italy,National,-,Financial,https://commission.europa.eu/publications/italy-draft-updated-necp-2021-2030_en,1,1,1,0,0.267,0.125,0.0,0.164
+54,Article 10 – Social Housing and Socio-Rehabilitative Centers,Italy,National,-,Service-based,https://commission.europa.eu/publications/italy-draft-updated-necp-2021-2030_en,1,1,1,0,0.267,0.125,0.0,0.164
+32,Social Allowances and Measures to Reduce Energy Bills,Italy,National,-,Financial,https://www.arera.it/consumatori/bonus-sociale,0,2,1,1,0.2,0.125,0.125,0.159
+106,Municipality of Barcelona – Energy Advice Points (PAE),Spain,Municipal,Barcelona,Service-based,https://www.habitatge.barcelona/es/servicios-ayudas/derechos-energeticos/los-puntos-de-asesoramiento-energetico,0,2,1,1,0.2,0.125,0.125,0.159
+110,Legislative Royal Decree 1/2013 – General Law on Rights of Persons with Disabilities,Spain,National,-,Regulatory,https://www.boe.es,2,0,0,0,0.333,0.0,0.0,0.15
+76,Winter Truce and Minimum Electricity Supply,France,National,-,Regulatory,https://www.service-public.fr/particuliers/vosdroits/F15141,1,0,0,2,0.167,0.0,0.25,0.125
+80,Inclusive Urban Mobility and Energy Transition Plan in Lyon,France,Municipal,Lyon,Service-based,https://avelo.grandlyon.com/fileadmin/user_upload/PlanVelo_2024_versionEN.pdf,1,1,0,0,0.267,0.0,0.0,0.12
+53,Article 8 – Economic Support for Persons with Disabilities and Families,Italy,National,-,Financial,https://commission.europa.eu/publications/italy-draft-updated-necp-2021-2030_en,1,1,0,0,0.267,0.0,0.0,0.12
+56,Article 27 – Financial Support for Vehicle Modifications,Italy,National,-,Financial,https://commission.europa.eu/publications/italy-draft-updated-necp-2021-2030_en,1,1,0,0,0.267,0.0,0.0,0.12
+40,Energy Performance Certificates,Italy,National,-,Regulatory,https://www.mase.gov.it/portale/,1,1,0,0,0.267,0.0,0.0,0.12
+51,"M5C2 – Social Infrastructures, Family, Community and Third Sector",Italy,National,-,Service-based,https://www.lavoro.gov.it/strumenti-e-servizi/Attuazione-Interventi-PNRR/Pagine/M5C2,1,1,0,0,0.267,0.0,0.0,0.12
+17,Mobility Allowance,Greece,National,-,Financial,https://www.opeka.gr,1,0,1,0,0.167,0.125,0.0,0.119
+29,Disability Social Support Services in Komotini,Greece,Municipal,Komotini,Service-based,https://www.komotini.gr,0,1,1,1,0.1,0.125,0.125,0.114
+36,Energy Tariff for Vulnerable Customers,Italy,National,-,Financial,https://www.arera.it/consumatori/bonus-sociale,0,1,1,1,0.1,0.125,0.125,0.114
+31,Disability Accessibility & Civil Protection Upgrades in Kifisia,Greece,Municipal,Kifisia,Service-based,https://kifissia.gr,0,1,1,0,0.1,0.125,0.0,0.089
+28,Accessibility & Emergency Support in Veria,Greece,Municipal,Veria,Service-based,https://www.veria.gr,0,1,1,0,0.1,0.125,0.0,0.089
+34,Reduced VAT on Natural Gas,Italy,National,-,Financial,https://www.mase.gov.it/portale/-/bonus-energetici,0,1,1,0,0.1,0.125,0.0,0.089
+33,Zero System Charges for Electricity,Italy,National,-,Regulatory,https://www.arera.it/consumatori/bonus-sociale/bonus-sociale-per-disagio-economico,0,1,1,0,0.1,0.125,0.0,0.089
+30,Social & Accessibility Support in Thermaikos,Greece,Municipal,Thermaikos,Service-based,https://www.thermaikos.gr,0,1,1,0,0.1,0.125,0.0,0.089
+132,Covenant of Mayors Energy and Sustainable Mobility Programmes in Limassol,Cyprus,Municipal,Limassol,Strategic/Plan,https://www.limassol.org.cy/en/home/1000,0,0,2,0,0.0,0.25,0.0,0.088
+93,Accessibility and Social Inclusion Measures in Besançon,France,Municipal,Besançon,Service-based,https://www.besancon.fr/solidarites-handicap/,0,1,0,1,0.1,0.0,0.125,0.07
+2,Regulatory Package to Protect Affected Households,Greece,National,-,Regulatory,https://www.gov.gr,0,1,0,0,0.1,0.0,0.0,0.045
+11,M8: Carrying Out Targeted Information and Education Actions,Greece,National,-,Service-based,https://ypen.gov.gr,0,1,0,0,0.1,0.0,0.0,0.045
+95,Inclusive Urban Mobility and Accessibility in Lyon,France,Municipal,Lyon,Service-based,https://www.grandlyon.com/mes-services-au-quotidien/se-deplacer/accessibilite,0,1,0,0,0.1,0.0,0.0,0.045
+61,Article 42 – National Fund for Regional Disability Initiatives,Italy,National,-,Financial,https://disabilita.governo.it/it/attivita-svolte-e-in-programma/principali-misure/,0,1,0,0,0.1,0.0,0.0,0.045
+43,Subsidized Energy Tariffs,Italy,National,-,Financial,https://www.arera.it/consumatori/bonus-sociale,0,1,0,0,0.1,0.0,0.0,0.045
+27,Accessibility & Disability Support in Athens,Greece,Municipal,Athens,Service-based,https://www.cityofathens.gr,0,1,0,0,0.1,0.0,0.0,0.045
+10,M7: Information and Education of Affected Households – Energy Efficiency Obligations,Greece,National,-,Service-based,https://ypen.gov.gr,0,0,1,0,0.0,0.125,0.0,0.044
+131,"Green Transition, Sustainable Tourism and Energy Efficiency Projects in Ayia Napa",Cyprus,Municipal,Ayia Napa,Strategic/Project,https://www.agianapa.org.cy/el/,0,0,1,0,0.0,0.125,0.0,0.044
+130,Local Sustainable Energy Initiatives in Athienou,Cyprus,Municipal,Athienou,Strategic/Project,https://www.athienou.org.cy/,0,0,1,0,0.0,0.125,0.0,0.044
+44,Expanded Eligibility for Bonuses,Italy,National,-,Regulatory,https://www.sgate.anci.it/,0,0,0,0,0.0,0.0,0.0,0.0
