@@ -1,0 +1,17 @@
+__pycache__/
+*.pyc
+.venv/
+venv/
+.vscode/
+*.npy
+*.npz
+*.pt
+*.bin
+*.pkl
+data_raw/
+raw/
+policies_raw/
+*.pdf
+*.docx
+*.pptx
+outputs_big/
